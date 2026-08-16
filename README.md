@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://mlwithrithik.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mlwithrithik.netlify.app-000?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rithik-e/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rithik.devpro@gmail.com"><img src="https://img.shields.io/badge/Email-rithik.devpro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
