@@ -1,145 +1,60 @@
-# Hi, I'm Rithik E 👋
+<h1 align="left">Hi, I'm Rithik E 👋</h1>
 
-### Machine Learning & AI Engineer | Python | ML | Deep Learning | GenAI
+<h3 align="left">ML/AI Engineer building GenAI, RAG, and Computer Vision systems end-to-end — from model to deployed API.</h3>
 
-I'm a Computer Science Engineering student passionate about building practical **Machine Learning, Deep Learning, and Generative AI applications**.
-
-I enjoy taking an idea from **data and model development to a working application**, including APIs, databases, deployment, and automation.
-
----
-
-## 🚀 What I'm Working On
-
-* 🤖 Machine Learning & Deep Learning applications
-* 🧠 Generative AI and LLM applications
-* 🔎 Retrieval-Augmented Generation (RAG)
-* 👁️ Computer Vision
-* ⚙️ AI application deployment and MLOps
-* 🐳 Docker and CI/CD
-* 🌐 Backend development for AI applications
+<p align="left">
+  <a href="https://mlwithrithik.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-mlwithrithik.netlify.app-000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rithik-e/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rithik.devpro@gmail.com"><img src="https://img.shields.io/badge/Email-rithik.devpro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### About
 
-### AI / Machine Learning
+I'm a Computer Science Engineering student focused on Machine Learning, Deep Learning, and Generative AI. I like taking a project the whole way — data, model, API, database, deployment — rather than stopping once accuracy looks good on paper.
 
-`Python` `Scikit-learn` `PyTorch` `Pandas` `NumPy` `OpenCV` `YOLO`
+Currently building toward AI Agents and MLOps, after working through classic ML, deep learning, and RAG/LLM applications.
 
-### Generative AI
-
-`LLMs` `RAG` `Hugging Face` `Embeddings` `FAISS`
-
-### Backend & Databases
-
-`FastAPI` `Django` `Node.js` `Express.js` `PostgreSQL` `MySQL` `Supabase`
-
-### DevOps & Tools
-
-`Docker` `Git` `GitHub` `Jenkins` `n8n`
-
-### Frontend
-
-`HTML` `CSS` `JavaScript` `React` `Tailwind CSS`
+Open to ML/AI, Data Science, and GenAI roles or collaborations where I can learn from experienced engineers on real problems.
 
 ---
 
-## 🔥 Featured Projects
+### Featured Projects
 
-### 🔥 FireGuard AI
+**[FireGuard AI](https://github.com/rithik-dev31)** — Real-time fire detection from images and video using YOLO. Built to explore low-latency computer vision inference rather than just offline accuracy.
 
-A computer vision system for detecting fire from images/video using deep learning.
+**[AI Portfolio Assistant](https://github.com/rithik-dev31)** — A RAG-based assistant that answers questions about my work, using FAISS for retrieval and an LLM for generation. Doubles as a live demo of a deployed RAG pipeline.
 
-**Focus:** Computer Vision • YOLO • Python • Real-time Detection
+**[Student Task Manager](https://github.com/rithik-dev31)** — A full-stack app for tracking assignments and coding progress, built on Next.js + Supabase/PostgreSQL with automated workflows.
 
----
+**[ML Projects Collection](https://github.com/rithik-dev31)** — A set of classification, regression, and feature-engineering exercises on real-world datasets, focused on clean preprocessing and honest evaluation.
 
-### 🤖 AI Portfolio Assistant
-
-An AI-powered assistant that answers questions about my skills, projects, and experience using a Retrieval-Augmented Generation pipeline.
-
-**Focus:** RAG • Embeddings • FAISS • LLMs • Python • Deployment
+*(Swap these links for your actual repo URLs.)*
 
 ---
 
-### 📚 Student Task Manager
+### Stack
 
-A web application for managing student assignments and tracking coding progress.
-
-**Focus:** Next.js • Supabase • PostgreSQL • APIs • Automation
-
----
-
-### 🧠 Machine Learning Projects
-
-A collection of practical ML projects covering:
-
-* Classification
-* Regression
-* Data preprocessing
-* Feature engineering
-* Model evaluation
-* Real-world datasets
-
-**Focus:** Python • Pandas • NumPy • Scikit-learn
+**AI/ML** — Python, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, YOLO
+**GenAI** — LLMs, RAG, Hugging Face, Embeddings, FAISS
+**Backend** — FastAPI, Django, Node.js, Express.js, PostgreSQL, MySQL, Supabase
+**DevOps** — Docker, Git, Jenkins, n8n
+**Frontend** — React, Tailwind CSS
 
 ---
 
-## 📈 My Learning Journey
+### GitHub Stats
 
-Currently focusing on:
-
-```text
-Machine Learning
-      ↓
-Deep Learning
-      ↓
-Generative AI
-      ↓
-RAG & LLM Applications
-      ↓
-AI Agents
-      ↓
-MLOps & Production AI
-```
-
-My goal is to become an engineer who can build **complete AI systems**, not just train models.
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rithik-dev31&show_icons=true&theme=default&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rithik-dev31&layout=compact&hide_border=true" />
+</p>
 
 ---
 
-## 🧩 Beyond Models
+### Let's Connect
 
-I believe a good ML project doesn't end when the model reaches a good accuracy.
-
-I'm also learning how to:
-
-* Build APIs around ML models
-* Connect models with databases
-* Deploy AI applications
-* Containerize applications with Docker
-* Automate workflows
-* Build evaluation pipelines
-* Monitor and improve AI systems
-
----
-
-## 📊 GitHub Stats
-
-![Rithik's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rithik-dev31\&show_icons=true\&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rithik-dev31\&layout=compact\&theme=transparent)
-
----
-
-## 🤝 Let's Connect
-
-* 💼 LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/)
-* 🌐 Portfolio: [mlwithrithik.netlify.app](https://mlwithrithik.netlify.app/)
-* 💻 GitHub: [github.com/rithik-dev31](https://github.com/rithik-dev31)
-* 📧 Email: [rithik.devpro@gmail.com](mailto:rithik.devpro@gmail.com)
-
----
-
-### 💡 Always Learning. Always Building.
-
-I'm currently looking for opportunities to contribute to **Machine Learning, AI, Data Science, and Generative AI projects** where I can learn from experienced engineers and solve real-world problems.
+📫 **Email:** rithik.devpro@gmail.com
+🌐 **Portfolio:** [mlwithrithik.netlify.app](https://mlwithrithik.netlify.app/)
+💻 **GitHub:** [@rithik-dev31](https://github.com/rithik-dev31)
