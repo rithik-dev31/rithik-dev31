@@ -41,19 +41,6 @@ The throughline: frontend → backend → cross-stack (Next.js/Supabase) → ML/
 
 ---
 
-### Featured Projects
-
-**[FireGuard AI](https://github.com/rithik-dev31/FireGuard_AI)** — Real-time fire detection from images and video using YOLO. Built to explore low-latency computer vision inference rather than just offline accuracy.
-
-**[AI Portfolio Assistant](https://github.com/rithik-dev31/askrithikbackend)** — A RAG-based assistant that answers questions about my work, using FAISS for retrieval and an LLM for generation. Doubles as a live demo of a deployed RAG pipeline.
-
-**[CareMate AI](https://github.com/rithik-dev31/caremate)** — A full-stack app for tracking assignments and coding progress, built on Next.js + Supabase/PostgreSQL with automated workflows.
-
-**[Customer Churn Prediction](https://github.com/rithik-dev31/churnprediction-pipeline)** — A machine learning project that predicts customer churn using customer data, with preprocessing, feature engineering, model training, and evaluation using Scikit-learn..
-
-
----
-
 ### Stack
 
 **AI/ML** — Python, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, YOLO
